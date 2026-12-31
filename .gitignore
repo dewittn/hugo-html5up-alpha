@@ -1,3 +1,4 @@
 .nova
 .DS_Store
 */public
+docker-stack*-op.yaml
